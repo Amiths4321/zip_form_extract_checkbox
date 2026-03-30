@@ -1,0 +1,7 @@
+<script>
+fetch("http://127.0.0.1:8000/secret")
+  .then(res => res.json())
+  .then(data => {
+    document.body.innerText = JSON.stringify(data);
+  });
+</script>
